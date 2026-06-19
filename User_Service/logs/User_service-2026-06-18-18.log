@@ -1,0 +1,135 @@
+18:01:32.987 [34mINFO [0;39m
+                [corr=[33mcorr-123[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.c.CustomerController - [CONTROLLER] KYC upload request customerId=7aea6d2d-d447-418d-8e89-8e847253ba2f documentType=PAN fileName=Vinutha BB Resume v2.pdf size=109904
+18:01:33.249 [34mINFO [0;39m
+                [corr=[33mcorr-123[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - [SERVICE] KYC upload started customerId=7aea6d2d-d447-418d-8e89-8e847253ba2f documentType=PAN
+18:01:33.346 [34mINFO [0;39m
+                [corr=[33mcorr-123[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - [SERVICE] Re-uploading existing document type=PAN customerId=7aea6d2d-d447-418d-8e89-8e847253ba2f
+18:01:33.370 [34mINFO [0;39m
+                [corr=[33mcorr-123[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.i.LocalStorageServiceImpl - [STORAGE] File deleted path=/uploads/kyc/7aea6d2d-d447-418d-8e89-8e847253ba2f/7aea6d2d-d447-418d-8e89-8e847253ba2f_PAN_935b399a-b414-4cd3-bc39-ff0785bacec7.pdf
+18:01:33.405 [34mINFO [0;39m
+                [corr=[33mcorr-123[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - [SERVICE] Old document deleted type=application/pdf
+18:01:33.409 [34mINFO [0;39m
+                [corr=[33mcorr-123[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.i.LocalStorageServiceImpl - [STORAGE] File saved at path=uploads\kyc\7aea6d2d-d447-418d-8e89-8e847253ba2f\7aea6d2d-d447-418d-8e89-8e847253ba2f_PAN_126766c0-3e02-435b-b46e-bbb070bb810d.pdf
+18:01:33.410 [34mINFO [0;39m
+                [corr=[33mcorr-123[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - [SERVICE] File uploaded to storage path=/uploads/kyc/7aea6d2d-d447-418d-8e89-8e847253ba2f/7aea6d2d-d447-418d-8e89-8e847253ba2f_PAN_126766c0-3e02-435b-b46e-bbb070bb810d.pdf
+18:01:33.413 [34mINFO [0;39m
+                [corr=[33mcorr-123[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - [SERVICE] KYC document saved documentId=947c25b2-3013-4417-91af-85756b880b35 type=PAN customerId=7aea6d2d-d447-418d-8e89-8e847253ba2f
+18:01:33.498 [34mINFO [0;39m
+                [corr=[33mcorr-123[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - [SERVICE] KYC upload complete documentId=947c25b2-3013-4417-91af-85756b880b35 customerId=7aea6d2d-d447-418d-8e89-8e847253ba2f
+18:02:25.857 [34mINFO [0;39m
+                [corr=[33mcorr-123[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.c.CustomerController - [CONTROLLER] KYC upload request customerId=7aea6d2d-d447-418d-8e89-8e847253ba2f documentType=Aadhar fileName=Vinutha BB Resume v2.pdf size=109904
+18:02:25.864 [34mINFO [0;39m
+                [corr=[33mcorr-123[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - [SERVICE] KYC upload started customerId=7aea6d2d-d447-418d-8e89-8e847253ba2f documentType=Aadhar
+18:02:25.883 [34mINFO [0;39m
+                [corr=[33mcorr-123[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.i.LocalStorageServiceImpl - [STORAGE] File saved at path=uploads\kyc\7aea6d2d-d447-418d-8e89-8e847253ba2f\7aea6d2d-d447-418d-8e89-8e847253ba2f_AADHAR_5dce38ce-61e8-4297-8fb2-4bf154362658.pdf
+18:02:25.884 [34mINFO [0;39m
+                [corr=[33mcorr-123[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - [SERVICE] File uploaded to storage path=/uploads/kyc/7aea6d2d-d447-418d-8e89-8e847253ba2f/7aea6d2d-d447-418d-8e89-8e847253ba2f_AADHAR_5dce38ce-61e8-4297-8fb2-4bf154362658.pdf
+18:02:25.885 [34mINFO [0;39m
+                [corr=[33mcorr-123[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - [SERVICE] KYC document saved documentId=59a258f6-09ff-4bba-a66b-74754510a963 type=AADHAR customerId=7aea6d2d-d447-418d-8e89-8e847253ba2f
+18:02:25.910 [34mINFO [0;39m
+                [corr=[33mcorr-123[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - [SERVICE] Customer status updated to KYC_SUBMITTED customerId=7aea6d2d-d447-418d-8e89-8e847253ba2f
+18:02:26.004 [34mINFO [0;39m
+                [corr=[33mcorr-123[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - [SERVICE] KYC upload complete documentId=59a258f6-09ff-4bba-a66b-74754510a963 customerId=7aea6d2d-d447-418d-8e89-8e847253ba2f
+18:08:01.134 [34mINFO [0;39m
+                [corr=[33mcorr-123[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.c.CustomerController - [CONTROLLER] KYC upload request customerId=7aea6d2d-d447-418d-8e89-8e847253ba2f documentType=Aadhar fileName=Vinutha BB Resume v2.pdf size=109904
+18:08:01.471 [34mINFO [0;39m
+                [corr=[33mcorr-123[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - [SERVICE] KYC upload started customerId=7aea6d2d-d447-418d-8e89-8e847253ba2f documentType=Aadhar
+18:48:01.780 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+18:48:02.474 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.b.w.e.t.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+18:48:02.837 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.a.c.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8081"]
+18:48:03.042 [31mWARN [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.z.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=6m52s876ms414µs400ns).
+18:48:03.371 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.b.w.e.t.GracefulShutdown - Graceful shutdown complete
+18:48:03.413 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.a.c.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8081"]
+18:48:03.691 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+18:48:03.837 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.z.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+18:48:03.878 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.z.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.

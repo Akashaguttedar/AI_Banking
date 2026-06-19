@@ -1,0 +1,82 @@
+<configuration>
+
+    <!-- CENTRAL LOG LOCATION -->
+    <property name="LOG_PATH" value="./logs"/>
+
+    <!-- SERVICE NAME (override per service) -->
+    <property name="SERVICE_NAME" value="User_service"/>
+
+    <appender name="ConsoleOutput"
+        class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>  %d{HH:mm:ss.SSS} %highlight(%-5level)
+                [corr=%yellow(%X{correlationId:-NO_CORR})]
+                [trace=%cyan(%X{traceId:-NO_TRACE}) span=%cyan(%X{spanId:-NO_SPAN})]
+                [user=%X{userId:-NO_USER}]
+                %logger{30} - %msg%n
+             </pattern>
+            </encoder>
+      
+    </appender>
+    
+   <!--  FILE APPENDER 
+    <appender name="FILE"
+              class="ch.qos.logback.core.rolling.RollingFileAppender">
+
+        <file>${LOG_PATH}/${SERVICE_NAME}.log</file>
+
+        <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+            <fileNamePattern>${LOG_PATH}/${SERVICE_NAME}-%d{yyyy-MM-dd}.log</fileNamePattern>
+            <maxHistory>30</maxHistory> 
+        </rollingPolicy>
+
+        <encoder>
+            <pattern>
+                %d{yyyy-MM-dd HH:mm:ss} %-5level
+                [correlationId=%X{correlationId}]
+                [traceId=%X{traceId} spanId=%X{spanId}]
+                %logger - %msg%n
+            </pattern>
+        </encoder>
+
+    </appender>-->
+    
+    
+    
+    <!-- Rolling file appender — rotate daily, keep 30 days -->
+     <appender name="FILE" class="ch.qos.logback.core.rolling.RollingFileAppender"> 
+    <file>${LOG_PATH}/${SERVICE_NAME}.log</file>
+     <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy"> 
+     <fileNamePattern>${LOG_PATH}/${SERVICE_NAME}-%d{yyyy-MM-dd-HH}.log</fileNamePattern>
+      <maxHistory>30</maxHistory>
+       <totalSizeCap>5GB</totalSizeCap>
+        </rollingPolicy>
+            <encoder>
+            <pattern>
+               <pattern> %d{HH:mm:ss.SSS} %highlight(%-5level)
+                [corr=%yellow(%X{correlationId:-NO_CORR})]
+                [trace=%cyan(%X{traceId:-NO_TRACE}) span=%cyan(%X{spanId:-NO_SPAN})]
+               [user=%X{userId:-NO_USER}]
+                %logger{30} - %msg%n </pattern>
+            </pattern>
+        </encoder>
+           
+         </appender> 
+         <root level="INFO"> 
+              <appender-ref ref="ConsoleOutput"/>
+              <appender-ref ref="FILE"/> 
+           </root> 
+             <logger name="com.user.service" level="DEBUG"/>
+             <logger name="org.springframework.web" level="WARN"/>
+            <logger name="org.hibernate.SQL" level="WARN"/>
+
+   <!--  ROOT LOGGER 
+    <root level="INFO">
+     <appender-ref ref="ConsoleOutput"/>
+        </root>
+        
+        <logger name="Banking.User.Services" level="TRACE" addtivity="false">
+        <appender-ref ref="FILE"/>
+        </logger>-->
+
+</configuration>

@@ -1,0 +1,1174 @@
+16:01:32.201 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+16:01:32.298 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.b.w.e.t.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+16:01:32.304 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.a.c.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8081"]
+16:01:32.574 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.b.w.e.t.GracefulShutdown - Graceful shutdown complete
+16:01:32.576 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.a.c.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8081"]
+16:01:32.605 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+16:01:32.626 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.z.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+16:01:32.647 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.z.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+16:02:07.134 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.h.v.internal.util.Version - HV000001: Hibernate Validator 8.0.3.Final
+16:02:07.195 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.UserServiceApplication - Starting UserServiceApplication using Java 17.0.3.1 with PID 6220 (C:\Users\akash\Documents\workspace-spring-tools-for-eclipse-4.32.2.RELEASE\Banking_AI\User_Service\target\classes started by akash in C:\Users\akash\Documents\workspace-spring-tools-for-eclipse-4.32.2.RELEASE\Banking_AI\User_Service)
+16:02:07.196 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.UserServiceApplication - No active profile set, falling back to 1 default profile: "default"
+16:02:08.331 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+16:02:08.403 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 61 ms. Found 2 JPA repository interfaces.
+16:02:08.912 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.b.w.e.t.TomcatWebServer - Tomcat initialized with port 8081 (http)
+16:02:08.925 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.a.c.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+16:02:08.927 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.a.c.core.StandardService - Starting service [Tomcat]
+16:02:08.927 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.a.c.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.54]
+16:02:08.993 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.a.c.c.C.[.[localhost].[/] - Initializing Spring embedded WebApplicationContext
+16:02:08.994 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1738 ms
+16:02:09.317 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.h.j.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+16:02:09.383 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.49.Final
+16:02:09.421 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+16:02:09.742 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+16:02:09.781 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.z.hikari.HikariDataSource - HikariPool-1 - Starting...
+16:02:10.203 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.z.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@15c4b1a4
+16:02:10.206 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.z.hikari.HikariDataSource - HikariPool-1 - Start completed.
+16:02:10.325 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.h.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.33
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+16:02:11.261 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+16:02:11.452 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+16:02:11.802 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.d.j.r.q.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+16:02:12.268 [31mWARN [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+16:02:12.788 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.w.s.a.s.AnnotationActionEndpointMapping - Supporting [WS-Addressing August 2004, WS-Addressing 1.0]
+16:02:12.807 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.b.a.e.w.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+16:02:12.872 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.a.c.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+16:02:12.895 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.b.w.e.t.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+16:02:12.908 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.UserServiceApplication - Started UserServiceApplication in 6.374 seconds (process running for 7.144)
+16:02:13.277 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.a.c.c.C.[.[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+16:02:30.596 [34mINFO [0;39m
+                [corr=[33mcore-1234[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.c.CustomerController - POST /api/v1/customers/register - received registration request for username=guttedar126
+16:02:30.605 [34mINFO [0;39m
+                [corr=[33mcore-1234[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - Entering registerCustomer for username=guttedar126
+16:02:30.633 [34mINFO [0;39m
+                [corr=[33mcore-1234[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - Customer registered successfully: customerId=4df3aea1-4625-4cb2-8b4d-ce7bec1a508b, status=PENDING_KYC
+16:02:30.685 [34mINFO [0;39m
+                [corr=[33mcore-1234[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.c.CustomerController - POST /api/v1/customers/register - registration successful for customerId=4df3aea1-4625-4cb2-8b4d-ce7bec1a508b
+16:02:44.449 [34mINFO [0;39m
+                [corr=[33m76c0586b-518e-4c8b-a644-93069f7154c8[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.c.CustomerController - DELETE /api/v1/customers/4df3aea1-4625-4cb2-8b4d-ce7bec1a508b - delete request received
+16:02:44.451 [34mINFO [0;39m
+                [corr=[33m76c0586b-518e-4c8b-a644-93069f7154c8[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - Entering delete for customerId=4df3aea1-4625-4cb2-8b4d-ce7bec1a508b
+16:02:44.550 [34mINFO [0;39m
+                [corr=[33m76c0586b-518e-4c8b-a644-93069f7154c8[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - Customer deleted: customerId=4df3aea1-4625-4cb2-8b4d-ce7bec1a508b, username= guttedar126
+16:02:44.580 [34mINFO [0;39m
+                [corr=[33m76c0586b-518e-4c8b-a644-93069f7154c8[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.c.CustomerController - DELETE /api/v1/customers/4df3aea1-4625-4cb2-8b4d-ce7bec1a508b - delete successful for username=guttedar126
+16:02:53.698 [34mINFO [0;39m
+                [corr=[33mcore-1234[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.c.CustomerController - POST /api/v1/customers/register - received registration request for username=guttedar126
+16:02:53.699 [34mINFO [0;39m
+                [corr=[33mcore-1234[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - Entering registerCustomer for username=guttedar126
+16:02:53.701 [34mINFO [0;39m
+                [corr=[33mcore-1234[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - Customer registered successfully: customerId=cef2ae0e-52f0-4da2-9975-65ae37312ef4, status=PENDING_KYC
+16:02:53.711 [34mINFO [0;39m
+                [corr=[33mcore-1234[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.c.CustomerController - POST /api/v1/customers/register - registration successful for customerId=cef2ae0e-52f0-4da2-9975-65ae37312ef4
+16:03:15.087 [34mINFO [0;39m
+                [corr=[33mcorr-123[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.c.CustomerController - [CONTROLLER] KYC upload request customerId=cef2ae0e-52f0-4da2-9975-65ae37312ef4 documentType=Aadhar fileName=Vinutha BB Resume v2.pdf size=109904
+16:03:15.089 [34mINFO [0;39m
+                [corr=[33mcorr-123[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - [SERVICE] KYC upload started customerId=cef2ae0e-52f0-4da2-9975-65ae37312ef4 documentType=Aadhar
+16:03:15.116 [34mINFO [0;39m
+                [corr=[33mcorr-123[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.i.LocalStorageServiceImpl - [STORAGE] File saved at path=uploads\kyc\cef2ae0e-52f0-4da2-9975-65ae37312ef4\cef2ae0e-52f0-4da2-9975-65ae37312ef4_AADHAR_f138d66d-b321-4e25-ac33-23accc063750.pdf
+16:03:15.116 [34mINFO [0;39m
+                [corr=[33mcorr-123[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - [SERVICE] File uploaded to storage path=/uploads/kyc/cef2ae0e-52f0-4da2-9975-65ae37312ef4/cef2ae0e-52f0-4da2-9975-65ae37312ef4_AADHAR_f138d66d-b321-4e25-ac33-23accc063750.pdf
+16:03:15.118 [34mINFO [0;39m
+                [corr=[33mcorr-123[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - [SERVICE] KYC document saved documentId=a3c8f2db-0dec-4927-b9ae-d132ffa60c57 type=AADHAR customerId=cef2ae0e-52f0-4da2-9975-65ae37312ef4
+16:03:15.187 [34mINFO [0;39m
+                [corr=[33mcorr-123[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - [SERVICE] KYC upload complete documentId=a3c8f2db-0dec-4927-b9ae-d132ffa60c57 customerId=cef2ae0e-52f0-4da2-9975-65ae37312ef4
+16:03:23.929 [34mINFO [0;39m
+                [corr=[33me4f822f1-dc0e-411c-a6b6-86aef00d2596[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.c.CustomerController - DELETE /api/v1/customers/4df3aea1-4625-4cb2-8b4d-ce7bec1a508b - delete request received
+16:03:23.931 [34mINFO [0;39m
+                [corr=[33me4f822f1-dc0e-411c-a6b6-86aef00d2596[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - Entering delete for customerId=4df3aea1-4625-4cb2-8b4d-ce7bec1a508b
+16:03:23.935 [31mWARN [0;39m
+                [corr=[33me4f822f1-dc0e-411c-a6b6-86aef00d2596[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - Customer not found for id=4df3aea1-4625-4cb2-8b4d-ce7bec1a508b
+16:03:23.937 [1;31mERROR[0;39m
+                [corr=[33me4f822f1-dc0e-411c-a6b6-86aef00d2596[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - Delete failed for id=4df3aea1-4625-4cb2-8b4d-ce7bec1a508b: Customer not found
+16:03:32.880 [34mINFO [0;39m
+                [corr=[33mf4ab58f2-afba-49c0-8442-d44c6152fc17[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.c.CustomerController - DELETE /api/v1/customers/cef2ae0e-52f0-4da2-9975-65ae37312ef4 - delete request received
+16:03:32.882 [34mINFO [0;39m
+                [corr=[33mf4ab58f2-afba-49c0-8442-d44c6152fc17[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - Entering delete for customerId=cef2ae0e-52f0-4da2-9975-65ae37312ef4
+16:03:32.888 [34mINFO [0;39m
+                [corr=[33mf4ab58f2-afba-49c0-8442-d44c6152fc17[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - Customer deleted: customerId=cef2ae0e-52f0-4da2-9975-65ae37312ef4, username= guttedar126
+16:03:32.929 [31mWARN [0;39m
+                [corr=[33mf4ab58f2-afba-49c0-8442-d44c6152fc17[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.h.e.j.spi.SqlExceptionHelper - SQL Error: 1451, SQLState: 23000
+16:03:32.929 [1;31mERROR[0;39m
+                [corr=[33mf4ab58f2-afba-49c0-8442-d44c6152fc17[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.h.e.j.spi.SqlExceptionHelper - Cannot delete or update a parent row: a foreign key constraint fails (`banking_ai`.`kyc_documents`, CONSTRAINT `FK4wjdn7e8b93f4gu0rvoo793sa` FOREIGN KEY (`user_id`) REFERENCES `customer` (`cutomer_id`))
+16:03:32.939 [1;31mERROR[0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.a.c.c.C.[.[.[.[dispatcherServlet] - Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: org.springframework.dao.DataIntegrityViolationException: could not execute statement [Cannot delete or update a parent row: a foreign key constraint fails (`banking_ai`.`kyc_documents`, CONSTRAINT `FK4wjdn7e8b93f4gu0rvoo793sa` FOREIGN KEY (`user_id`) REFERENCES `customer` (`cutomer_id`))] [delete from customer where cutomer_id=?]; SQL [delete from customer where cutomer_id=?]; constraint [null]] with root cause
+java.sql.SQLIntegrityConstraintViolationException: Cannot delete or update a parent row: a foreign key constraint fails (`banking_ai`.`kyc_documents`, CONSTRAINT `FK4wjdn7e8b93f4gu0rvoo793sa` FOREIGN KEY (`user_id`) REFERENCES `customer` (`cutomer_id`))
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:109)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1166)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1101)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1448)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:1084)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:194)
+	at org.hibernate.engine.jdbc.mutation.internal.AbstractMutationExecutor.performNonBatchedMutation(AbstractMutationExecutor.java:134)
+	at org.hibernate.engine.jdbc.mutation.internal.MutationExecutorSingleNonBatched.performNonBatchedOperations(MutationExecutorSingleNonBatched.java:55)
+	at org.hibernate.engine.jdbc.mutation.internal.AbstractMutationExecutor.execute(AbstractMutationExecutor.java:55)
+	at org.hibernate.persister.entity.mutation.AbstractDeleteCoordinator.doStaticDelete(AbstractDeleteCoordinator.java:280)
+	at org.hibernate.persister.entity.mutation.AbstractDeleteCoordinator.delete(AbstractDeleteCoordinator.java:87)
+	at org.hibernate.action.internal.EntityDeleteAction.execute(EntityDeleteAction.java:131)
+	at org.hibernate.engine.spi.ActionQueue.executeActions(ActionQueue.java:644)
+	at org.hibernate.engine.spi.ActionQueue.executeActions(ActionQueue.java:511)
+	at org.hibernate.event.internal.AbstractFlushingEventListener.performExecutions(AbstractFlushingEventListener.java:414)
+	at org.hibernate.event.internal.DefaultFlushEventListener.onFlush(DefaultFlushEventListener.java:41)
+	at org.hibernate.event.service.internal.EventListenerGroupImpl.fireEventOnEachListener(EventListenerGroupImpl.java:127)
+	at org.hibernate.internal.SessionImpl.doFlush(SessionImpl.java:1429)
+	at org.hibernate.internal.SessionImpl.managedFlush(SessionImpl.java:491)
+	at org.hibernate.internal.SessionImpl.flushBeforeTransactionCompletion(SessionImpl.java:2354)
+	at org.hibernate.internal.SessionImpl.beforeTransactionCompletion(SessionImpl.java:1978)
+	at org.hibernate.engine.jdbc.internal.JdbcCoordinatorImpl.beforeTransactionCompletion(JdbcCoordinatorImpl.java:439)
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcResourceLocalTransactionCoordinatorImpl.beforeCompletionCallback(JdbcResourceLocalTransactionCoordinatorImpl.java:169)
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcResourceLocalTransactionCoordinatorImpl$TransactionDriverControlImpl.commit(JdbcResourceLocalTransactionCoordinatorImpl.java:267)
+	at org.hibernate.engine.transaction.internal.TransactionImpl.commit(TransactionImpl.java:101)
+	at org.springframework.orm.jpa.JpaTransactionManager.doCommit(JpaTransactionManager.java:563)
+	at org.springframework.transaction.support.AbstractPlatformTransactionManager.processCommit(AbstractPlatformTransactionManager.java:795)
+	at org.springframework.transaction.support.AbstractPlatformTransactionManager.commit(AbstractPlatformTransactionManager.java:758)
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.commitTransactionAfterReturning(TransactionAspectSupport.java:698)
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:416)
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:728)
+	at com.user_service.services.imp.CustomerServicesIMP$$SpringCGLIB$$0.delete(<generated>)
+	at com.user_service.controller.CustomerController.delete(CustomerController.java:59)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:991)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:896)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doDelete(FrameworkServlet.java:936)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:596)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at com.user_service.filter.CorrelationIdFilter.doFilterInternal(CorrelationIdFilter.java:64)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1797)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+16:08:33.611 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+16:08:33.705 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.b.w.e.t.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+16:08:33.717 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.a.c.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8081"]
+16:08:33.992 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.b.w.e.t.GracefulShutdown - Graceful shutdown complete
+16:08:33.997 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.a.c.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8081"]
+16:08:34.035 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+16:08:34.058 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.z.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+16:08:34.099 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.z.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+16:13:34.142 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.h.v.internal.util.Version - HV000001: Hibernate Validator 8.0.3.Final
+16:13:34.203 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.UserServiceApplication - Starting UserServiceApplication using Java 17.0.3.1 with PID 18780 (C:\Users\akash\Documents\workspace-spring-tools-for-eclipse-4.32.2.RELEASE\Banking_AI\User_Service\target\classes started by akash in C:\Users\akash\Documents\workspace-spring-tools-for-eclipse-4.32.2.RELEASE\Banking_AI\User_Service)
+16:13:34.204 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.UserServiceApplication - No active profile set, falling back to 1 default profile: "default"
+16:13:35.275 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+16:13:35.356 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 68 ms. Found 2 JPA repository interfaces.
+16:13:36.032 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.b.w.e.t.TomcatWebServer - Tomcat initialized with port 8081 (http)
+16:13:36.045 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.a.c.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+16:13:36.047 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.a.c.core.StandardService - Starting service [Tomcat]
+16:13:36.047 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.a.c.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.54]
+16:13:36.108 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.a.c.c.C.[.[localhost].[/] - Initializing Spring embedded WebApplicationContext
+16:13:36.109 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1857 ms
+16:13:36.376 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.h.j.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+16:13:36.443 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.49.Final
+16:13:36.482 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+16:13:36.802 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+16:13:36.840 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.z.hikari.HikariDataSource - HikariPool-1 - Starting...
+16:13:37.376 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.z.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@35c00c
+16:13:37.379 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.z.hikari.HikariDataSource - HikariPool-1 - Start completed.
+16:13:37.500 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.h.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.33
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+16:13:39.096 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+16:13:39.518 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+16:13:40.009 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.d.j.r.q.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+16:13:40.584 [31mWARN [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+16:13:41.338 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.w.s.a.s.AnnotationActionEndpointMapping - Supporting [WS-Addressing August 2004, WS-Addressing 1.0]
+16:13:41.358 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.b.a.e.w.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+16:13:41.422 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.a.c.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+16:13:41.455 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.b.w.e.t.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+16:13:41.470 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.UserServiceApplication - Started UserServiceApplication in 7.789 seconds (process running for 8.525)
+16:13:41.973 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.a.c.c.C.[.[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+16:13:48.418 [34mINFO [0;39m
+                [corr=[33m891d66ab-4a94-4b70-8881-08e62ba2451a[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.c.CustomerController - DELETE /api/v1/customers/cef2ae0e-52f0-4da2-9975-65ae37312ef4 - delete request received
+16:13:48.430 [34mINFO [0;39m
+                [corr=[33m891d66ab-4a94-4b70-8881-08e62ba2451a[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - Entering delete for customerId=cef2ae0e-52f0-4da2-9975-65ae37312ef4
+16:13:48.616 [1;31mERROR[0;39m
+                [corr=[33m891d66ab-4a94-4b70-8881-08e62ba2451a[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - Delete failed for id=cef2ae0e-52f0-4da2-9975-65ae37312ef4: Customer cannot be deleted. Please remove all associated KYC documents before deleting the customer
+16:27:21.275 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+16:27:21.546 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.b.w.e.t.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+16:27:21.572 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.a.c.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8081"]
+16:27:21.871 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.b.w.e.t.GracefulShutdown - Graceful shutdown complete
+16:27:21.879 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.a.c.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8081"]
+16:27:21.942 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+16:27:21.983 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.z.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+16:27:22.045 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.z.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+16:27:29.574 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.h.v.internal.util.Version - HV000001: Hibernate Validator 8.0.3.Final
+16:27:29.831 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.UserServiceApplication - Starting UserServiceApplication using Java 17.0.3.1 with PID 2084 (C:\Users\akash\Documents\workspace-spring-tools-for-eclipse-4.32.2.RELEASE\Banking_AI\User_Service\target\classes started by akash in C:\Users\akash\Documents\workspace-spring-tools-for-eclipse-4.32.2.RELEASE\Banking_AI\User_Service)
+16:27:29.835 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.UserServiceApplication - No active profile set, falling back to 1 default profile: "default"
+16:27:31.996 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+16:27:32.161 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 114 ms. Found 2 JPA repository interfaces.
+16:27:32.787 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.b.w.e.t.TomcatWebServer - Tomcat initialized with port 8081 (http)
+16:27:32.803 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.a.c.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+16:27:32.804 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.a.c.core.StandardService - Starting service [Tomcat]
+16:27:32.805 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.a.c.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.54]
+16:27:32.892 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.a.c.c.C.[.[localhost].[/] - Initializing Spring embedded WebApplicationContext
+16:27:32.893 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2958 ms
+16:27:33.238 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.h.j.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+16:27:33.308 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.49.Final
+16:27:33.353 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+16:27:33.703 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+16:27:33.807 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.z.hikari.HikariDataSource - HikariPool-1 - Starting...
+16:27:34.258 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.z.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@341964d0
+16:27:34.260 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.z.hikari.HikariDataSource - HikariPool-1 - Start completed.
+16:27:34.388 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.h.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.33
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+16:27:35.502 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+16:27:35.766 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+16:27:36.146 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.d.j.r.q.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+16:27:36.642 [31mWARN [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+16:27:37.176 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.w.s.a.s.AnnotationActionEndpointMapping - Supporting [WS-Addressing August 2004, WS-Addressing 1.0]
+16:27:37.194 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.b.a.e.w.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+16:27:37.254 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.a.c.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+16:27:37.285 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.b.w.e.t.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+16:27:37.299 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.UserServiceApplication - Started UserServiceApplication in 8.611 seconds (process running for 9.707)
+16:27:37.899 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.a.c.c.C.[.[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+16:27:59.955 [34mINFO [0;39m
+                [corr=[33m89a88a1d-061e-49bd-91cd-64a2f1e106d8[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.c.CustomerController - DELETE /api/v1/customers/cef2ae0e-52f0-4da2-9975-65ae37312ef4 - delete request received
+16:27:59.989 [34mINFO [0;39m
+                [corr=[33m89a88a1d-061e-49bd-91cd-64a2f1e106d8[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - Entering delete for customerId=cef2ae0e-52f0-4da2-9975-65ae37312ef4
+16:28:04.165 [34mINFO [0;39m
+                [corr=[33m89a88a1d-061e-49bd-91cd-64a2f1e106d8[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.i.LocalStorageServiceImpl - [STORAGE] File deleted path=/uploads/kyc/cef2ae0e-52f0-4da2-9975-65ae37312ef4/cef2ae0e-52f0-4da2-9975-65ae37312ef4_AADHAR_f138d66d-b321-4e25-ac33-23accc063750.pdf
+16:28:04.260 [34mINFO [0;39m
+                [corr=[33m89a88a1d-061e-49bd-91cd-64a2f1e106d8[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - Customer deleted: customerId=cef2ae0e-52f0-4da2-9975-65ae37312ef4, username= guttedar126
+16:28:04.581 [34mINFO [0;39m
+                [corr=[33m89a88a1d-061e-49bd-91cd-64a2f1e106d8[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.c.CustomerController - DELETE /api/v1/customers/cef2ae0e-52f0-4da2-9975-65ae37312ef4 - delete successful for username=guttedar126
+16:36:31.547 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+16:36:31.714 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.b.w.e.t.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+16:36:31.729 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.a.c.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8081"]
+16:36:32.005 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.b.w.e.t.GracefulShutdown - Graceful shutdown complete
+16:36:32.017 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.a.c.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8081"]
+16:36:32.130 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+16:36:32.179 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.z.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+16:36:32.227 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.z.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+16:42:44.095 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.h.v.internal.util.Version - HV000001: Hibernate Validator 8.0.3.Final
+16:42:44.328 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.UserServiceApplication - Starting UserServiceApplication using Java 17.0.3.1 with PID 12432 (C:\Users\akash\Documents\workspace-spring-tools-for-eclipse-4.32.2.RELEASE\Banking_AI\User_Service\target\classes started by akash in C:\Users\akash\Documents\workspace-spring-tools-for-eclipse-4.32.2.RELEASE\Banking_AI\User_Service)
+16:42:44.332 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.UserServiceApplication - No active profile set, falling back to 1 default profile: "default"
+16:42:47.403 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+16:42:47.484 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 69 ms. Found 2 JPA repository interfaces.
+16:42:48.438 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.b.w.e.t.TomcatWebServer - Tomcat initialized with port 8081 (http)
+16:42:48.453 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.a.c.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+16:42:48.456 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.a.c.core.StandardService - Starting service [Tomcat]
+16:42:48.457 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.a.c.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.54]
+16:42:48.531 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.a.c.c.C.[.[localhost].[/] - Initializing Spring embedded WebApplicationContext
+16:42:48.531 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 4066 ms
+16:42:48.812 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.h.j.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+16:42:48.883 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.49.Final
+16:42:48.930 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+16:42:49.340 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+16:42:49.376 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.z.hikari.HikariDataSource - HikariPool-1 - Starting...
+16:42:49.875 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.z.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5ca8bd01
+16:42:49.877 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.z.hikari.HikariDataSource - HikariPool-1 - Start completed.
+16:42:50.069 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.h.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.33
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+16:42:51.626 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+16:42:51.886 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+16:42:52.284 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.d.j.r.q.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+16:42:52.789 [31mWARN [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+16:42:53.469 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.w.s.a.s.AnnotationActionEndpointMapping - Supporting [WS-Addressing August 2004, WS-Addressing 1.0]
+16:42:53.496 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.b.a.e.w.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+16:42:53.579 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.a.c.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+16:42:53.773 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.b.w.e.t.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+16:42:53.792 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.UserServiceApplication - Started UserServiceApplication in 10.331 seconds (process running for 11.208)
+16:42:54.295 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.a.c.c.C.[.[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+16:43:02.296 [34mINFO [0;39m
+                [corr=[33m725f6fb1-464c-4480-b6c7-a8db485c65ac[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.c.CustomerController - DELETE /api/v1/customers/cef2ae0e-52f0-4da2-9975-65ae37312ef4 - delete request received
+16:43:02.308 [34mINFO [0;39m
+                [corr=[33m725f6fb1-464c-4480-b6c7-a8db485c65ac[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - Entering delete for customerId=cef2ae0e-52f0-4da2-9975-65ae37312ef4
+16:43:02.416 [31mWARN [0;39m
+                [corr=[33m725f6fb1-464c-4480-b6c7-a8db485c65ac[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - Customer not found for id=cef2ae0e-52f0-4da2-9975-65ae37312ef4
+16:43:02.417 [1;31mERROR[0;39m
+                [corr=[33m725f6fb1-464c-4480-b6c7-a8db485c65ac[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - Delete failed for id=cef2ae0e-52f0-4da2-9975-65ae37312ef4: Customer not found
+16:43:07.640 [34mINFO [0;39m
+                [corr=[33mcorr-123[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.c.CustomerController - [CONTROLLER] KYC upload request customerId=cef2ae0e-52f0-4da2-9975-65ae37312ef4 documentType=Aadhar fileName=Vinutha BB Resume v2.pdf size=109904
+16:43:07.644 [34mINFO [0;39m
+                [corr=[33mcorr-123[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - [SERVICE] KYC upload started customerId=cef2ae0e-52f0-4da2-9975-65ae37312ef4 documentType=Aadhar
+16:43:15.525 [34mINFO [0;39m
+                [corr=[33mcore-1234[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.c.CustomerController - POST /api/v1/customers/register - received registration request for username=guttedar126
+16:43:15.530 [34mINFO [0;39m
+                [corr=[33mcore-1234[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - Entering registerCustomer for username=guttedar126
+16:43:15.579 [34mINFO [0;39m
+                [corr=[33mcore-1234[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - Customer registered successfully: customerId=270bd3f9-9874-4245-8a0c-7fcf711b72a0, status=PENDING_KYC
+16:43:15.663 [34mINFO [0;39m
+                [corr=[33mcore-1234[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.c.CustomerController - POST /api/v1/customers/register - registration successful for customerId=270bd3f9-9874-4245-8a0c-7fcf711b72a0
+16:43:27.489 [34mINFO [0;39m
+                [corr=[33mcorr-123[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.c.CustomerController - [CONTROLLER] KYC upload request customerId=270bd3f9-9874-4245-8a0c-7fcf711b72a0 documentType=Aadhar fileName=Vinutha BB Resume v2.pdf size=109904
+16:43:27.505 [34mINFO [0;39m
+                [corr=[33mcorr-123[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - [SERVICE] KYC upload started customerId=270bd3f9-9874-4245-8a0c-7fcf711b72a0 documentType=Aadhar
+16:43:27.748 [34mINFO [0;39m
+                [corr=[33mcorr-123[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.i.LocalStorageServiceImpl - [STORAGE] File saved at path=api\v1\customers\uploads\kyc\270bd3f9-9874-4245-8a0c-7fcf711b72a0\270bd3f9-9874-4245-8a0c-7fcf711b72a0_AADHAR_2c3908b0-0738-4c04-aa67-f2e99727df7f.pdf
+16:43:27.748 [34mINFO [0;39m
+                [corr=[33mcorr-123[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - [SERVICE] File uploaded to storage path=/api/v1/customers/uploads/kyc/270bd3f9-9874-4245-8a0c-7fcf711b72a0/270bd3f9-9874-4245-8a0c-7fcf711b72a0_AADHAR_2c3908b0-0738-4c04-aa67-f2e99727df7f.pdf
+16:43:27.750 [34mINFO [0;39m
+                [corr=[33mcorr-123[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - [SERVICE] KYC document saved documentId=ee34668d-d1c4-406b-966a-97711028baa5 type=AADHAR customerId=270bd3f9-9874-4245-8a0c-7fcf711b72a0
+16:43:27.955 [34mINFO [0;39m
+                [corr=[33mcorr-123[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.u.s.imp.CustomerServicesIMP - [SERVICE] KYC upload complete documentId=ee34668d-d1c4-406b-966a-97711028baa5 customerId=270bd3f9-9874-4245-8a0c-7fcf711b72a0
+16:43:48.176 [31mWARN [0;39m
+                [corr=[33md8634e47-a022-4643-b455-b0e1579db549[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.d.w.c.SpringDataJacksonConfiguration$PageModule$WarningLoggingModifier - Serializing PageImpl instances as-is is not supported, meaning that there is no guarantee about the stability of the resulting JSON structure!
+	For a stable JSON structure, please use Spring Data's PagedModel (globally via @EnableSpringDataWebSupport(pageSerializationMode = VIA_DTO))
+	or Spring HATEOAS and Spring Data's PagedResourcesAssembler as documented in https://docs.spring.io/spring-data/commons/reference/repositories/core-extensions.html#core.web.pageables.
+
+16:44:16.958 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+16:44:16.966 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.b.w.e.t.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+16:44:16.970 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.a.c.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8081"]
+16:44:17.335 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.b.w.e.t.GracefulShutdown - Graceful shutdown complete
+16:44:17.337 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.a.c.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8081"]
+16:44:17.351 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+16:44:17.360 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.z.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+16:44:17.374 [34mINFO [0;39m
+                [corr=[33mNO_CORR[0;39m]
+                [trace=[36mNO_TRACE[0;39m span=[36mNO_SPAN[0;39m]
+               [user=NO_USER]
+                c.z.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
